@@ -456,6 +456,62 @@
         }
       }
     },
+    "device-cast": {
+      "description": "Cast and control playback on DLNA/UPnP speakers & radios, Chromecast, AirPlay, and local audio devices",
+      "menu": {
+        "auto-wake": "Auto-wake network audio device (FSAPI)",
+        "debug-mode": "Developer Mode (Detailed Logs)",
+        "format": {
+          "aac": "AAC Remux (Low CPU)",
+          "auto": "Auto (Recommended)",
+          "label": "DLNA Audio Format",
+          "mp3": "MP3 (Maximum Compatibility)"
+        },
+        "fsapi-pin": "Set FSAPI / NetRemote PIN",
+        "http-port": "Set Local Stream HTTP Port"
+      },
+      "name": "Device Cast (Connect)",
+      "prompt": {
+        "fsapi-pin": {
+          "label": "NetRemote PIN for FSAPI-compatible network audio devices (default: 1234)",
+          "title": "FSAPI PIN"
+        },
+        "http-port": {
+          "label": "Fixed HTTP port for LAN audio streaming (0 = automatic)",
+          "title": "Stream HTTP Port"
+        }
+      },
+      "toast": {
+        "connect-failed": "Connection failed: {{error}}",
+        "connected": "Playing on {{device}}",
+        "device-added": "Added device: {{device}}",
+        "disconnected": "Returned playback to this computer"
+      },
+      "ui": {
+        "add-ip": "Add",
+        "add-manual-ip-row": "Add device by IP",
+        "clear-logs": "Clear",
+        "connecting-to": "Connecting to {{device}}...",
+        "copied": "Copied",
+        "copy-logs": "Copy",
+        "dev-logs": "Dev logs",
+        "disconnect": "Play on this computer",
+        "disconnect-short": "Disconnect",
+        "local-devices": "This computer",
+        "manual-ip-not-found": "No DLNA / Cast / AirPlay device found at {{ip}}",
+        "manual-ip-placeholder": "IP address (e.g. 192.168.1.50)",
+        "network-devices": "Network devices",
+        "no-logs": "No logs yet. Click Scan to inspect discovery.",
+        "no-network-devices": "No network devices found.",
+        "playing-on": "Playing on {{device}}",
+        "refresh": "Scan",
+        "searching-network": "Searching for devices...",
+        "standby": "Standby",
+        "switch": "Switch",
+        "this-computer": "This computer",
+        "title": "Connect to a device"
+      }
+    },
     "disable-autoplay": {
       "description": "Makes song start in \"paused\" mode",
       "menu": {

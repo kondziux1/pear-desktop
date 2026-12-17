@@ -456,6 +456,62 @@
         }
       }
     },
+    "device-cast": {
+      "description": "Odtwarzaj i steruj muzyką na głośnikach i radiach DLNA/UPnP, Chromecast, AirPlay oraz lokalnych wyjściach audio",
+      "menu": {
+        "auto-wake": "Automatycznie wybudzaj urządzenie sieciowe (FSAPI)",
+        "debug-mode": "Tryb deweloperski (szczegółowe logi)",
+        "format": {
+          "aac": "AAC Remux (Minimalne CPU)",
+          "auto": "Auto (Zalecane)",
+          "label": "Format audio DLNA",
+          "mp3": "MP3 (Maksymalna kompatybilność)"
+        },
+        "fsapi-pin": "Ustaw PIN FSAPI / NetRemote",
+        "http-port": "Ustaw lokalny port HTTP strumienia"
+      },
+      "name": "Odtwarzanie na urządzeniach (Connect)",
+      "prompt": {
+        "fsapi-pin": {
+          "label": "PIN NetRemote dla urządzeń obsługujących FSAPI (domyślnie: 1234)",
+          "title": "PIN FSAPI"
+        },
+        "http-port": {
+          "label": "Stały port HTTP dla strumienia w sieci LAN (0 = automatyczny)",
+          "title": "Port HTTP strumienia"
+        }
+      },
+      "toast": {
+        "connect-failed": "Nie udało się połączyć: {{error}}",
+        "connected": "Odtwarzanie na: {{device}}",
+        "device-added": "Dodano urządzenie: {{device}}",
+        "disconnected": "Powrócono do odtwarzania na tym komputerze"
+      },
+      "ui": {
+        "add-ip": "Dodaj",
+        "add-manual-ip-row": "Dodaj urządzenie po IP",
+        "clear-logs": "Wyczyść",
+        "connecting-to": "Łączenie z {{device}}...",
+        "copied": "Skopiowano",
+        "copy-logs": "Kopiuj",
+        "dev-logs": "Logi dev",
+        "disconnect": "Odtwarzaj na tym komputerze",
+        "disconnect-short": "Rozłącz",
+        "local-devices": "Ten komputer",
+        "manual-ip-not-found": "Nie znaleziono urządzenia DLNA / Cast / AirPlay pod adresem {{ip}}",
+        "manual-ip-placeholder": "Adres IP (np. 192.168.1.50)",
+        "network-devices": "Urządzenia w sieci",
+        "no-logs": "Brak logów. Kliknij ikonę odświeżania, aby zobaczyć skanowanie.",
+        "no-network-devices": "Nie znaleziono urządzeń w sieci.",
+        "playing-on": "Odtwarzanie na: {{device}}",
+        "refresh": "Szukaj",
+        "searching-network": "Wyszukiwanie urządzeń...",
+        "standby": "Czuwanie",
+        "switch": "Zmień",
+        "this-computer": "Ten komputer",
+        "title": "Połącz z urządzeniem"
+      }
+    },
     "disable-autoplay": {
       "description": "Wyłącza automatyczne odtwarzanie utworów",
       "menu": {
